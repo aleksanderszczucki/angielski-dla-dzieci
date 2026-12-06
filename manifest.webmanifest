@@ -1,0 +1,17 @@
+{
+  "name": "English Fox – angielski dla dzieci",
+  "short_name": "English Fox",
+  "description": "Angielski dla 9-latka: jedzenie, szkoła, koledzy, wycieczki. Gry, gwiazdki i lektor.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6e8",
+  "theme_color": "#ff8a3d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
